@@ -3,7 +3,7 @@ var CONFIG = {
   // Replace with your Calendly link to send "Book a Call" buttons to a calendar instead of WhatsApp.
   BOOKING_URL: "",
   WHATSAPP: "6289673144112",
-  EMAIL: "tanya@konsultankeuangan.id"
+  EMAIL: "info@harshaadvisory.com"
 };
 (function(){
   function wa(msg){return "https://wa.me/"+CONFIG.WHATSAPP+"?text="+encodeURIComponent(msg);}
